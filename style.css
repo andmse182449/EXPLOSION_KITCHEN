@@ -1,0 +1,296 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+a {
+  color: #ffffff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px 40px;
+}
+
+/* Header Styles */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 0;
+  position: relative;
+}
+
+.header .logo img {
+  height: 200px;
+}
+
+.header .main-nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 25px;
+}
+
+.header .main-nav a:hover,
+.header .side-nav a:hover {
+  opacity: 0.7;
+}
+
+.header .side-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.header .close-icon {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+/* Video Grid */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding-top: 20px;
+}
+
+.video-item {
+  border: 1px solid #222;
+  background-color: #111;
+  transition: transform 0.2s ease-in-out;
+}
+
+.video-item:hover {
+  transform: scale(1.02);
+}
+
+.video-thumbnail {
+  position: relative;
+  cursor: pointer;
+}
+
+.video-thumbnail img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.5);
+  border: 2px solid white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.play-button svg {
+  fill: white;
+  width: 25px;
+  height: 25px;
+  margin-left: 5px;
+}
+
+.video-details {
+  padding: 15px;
+}
+
+.video-top-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.video-title-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.video-title-container .avatar-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.video-title-container .video-title {
+  font-size: 1em;
+  margin: 0;
+}
+
+.video-actions {
+  display: flex;
+  gap: 15px;
+  font-size: 12px;
+  color: #aaa;
+  white-space: nowrap;
+}
+
+.video-footer {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.video-footer .youtube-icon {
+  width: 50px;
+  filter: invert(75%);
+}
+
+/* About Page */
+.about-hero {
+  background-color: #a6ff07;
+  color: #000;
+  padding: 20px 40px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.about-hero .header a {
+  color: #000;
+}
+
+.about-hero-content {
+  max-width: 900px;
+  margin: 5% auto 0 auto;
+  text-align: center;
+}
+
+.about-video-wrapper iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+}
+
+.about-hero-text h2 {
+  font-size: 2.5em;
+  margin: 30px 0 15px 0;
+}
+
+.about-hero-text p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.about-details {
+  background-color: #000;
+  padding: 80px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.about-section,
+.team-section,
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.about-details h2 {
+  font-size: 1em;
+  text-transform: uppercase;
+  color: #aaa;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.about-details h3 {
+  font-size: 2.5em;
+  margin: 0 0 20px 0;
+}
+
+.about-section p {
+  font-size: 1.2em;
+  line-height: 1.7;
+  max-width: 800px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px 20px;
+}
+
+.team-member h4 {
+  margin: 0 0 5px 0;
+  font-weight: 500;
+  color: #aaa;
+  line-height: 1.5;
+}
+
+.team-member p {
+  margin: 0;
+  font-size: 1.1em;
+  line-height: 1.5;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 60px;
+}
+
+.contact-card h3 {
+  font-size: 1.5em;
+  margin: 0 0 20px 0;
+}
+
+.contact-card p {
+  margin: 0 0 10px 0;
+}
+
+.contact-card .label {
+  text-transform: uppercase;
+  color: #aaa;
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 5px;
+  font-size: 0.9em;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .container,
+  .about-hero,
+  .about-details {
+    padding: 20px;
+  }
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-hero-text h2,
+  .about-details h3 {
+    font-size: 2em;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

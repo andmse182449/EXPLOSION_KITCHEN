@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explosion Kitchen - Music Videos</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../cursor/cursor.css" />
+    <style>
+      body {
+        background-color: black;
+        color: #ccff00;
+        padding: 10px 20px; /* Reduced top padding */
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .video-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* Two videos per row */
+        gap: 20px;
+        justify-items: center;
+      }
+
+      .video-grid iframe {
+        width: 100%;
+        max-width: 800px;
+        aspect-ratio: 16 / 9;
+        border: none;
+      }
+
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+
+      .main-nav a,
+      .side-nav a {
+        text-decoration: none;
+        margin: 0 10px;
+      }
+
+      .main-nav a:hover,
+      .side-nav a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="logo">
+          <a href="../index.html">
+            <img
+              src="https://res.cloudinary.com/dcwyv9jsj/image/upload/v1751778525/EXPLOSION_KITCHEN_FINAL_2_ht6kmy.png"
+              alt="Explosion Kitchen Logo"
+            />
+          </a>
+        </div>
+        <nav class="main-nav">
+          <a href="project.html">Music Video</a>
+          <a href="commercial.html">Commercial</a>
+          <a href="social.html">Social</a>
+        </nav>
+        <div class="side-nav">
+          <a href="../about.html">About Us</a>
+        </div>
+      </header>
+
+      <main>
+        <div class="video-grid">
+          <iframe
+            src="https://res.cloudinary.com/dcwyv9jsj/video/upload/v1754925243/H%E1%BB%8CC_C%C3%81CH_Y%C3%8AU_EM_-_Ph%E1%BA%A1m_%C4%90%C3%ACnh_Th%C3%A1i_Ng%C3%A2n_ft._Lou_Ho%C3%A0ng_cj5usi.mp4"
+            allowfullscreen
+          ></iframe>
+          <iframe
+            src="https://res.cloudinary.com/dcwyv9jsj/video/upload/v1754925318/72_Marco_-_V%C6%B0%E1%BB%9Dn_Hoa_feat_Dewie_x_Zaycee_-_Official_MV_w6hdtx.mp4"
+            allowfullscreen
+          ></iframe>
+          <iframe
+            src="https://res.cloudinary.com/dcwyv9jsj/video/upload/v1754925420/The_Sans_-_B%C3%A3o_Official_Music_Video_finawf.mp4"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </main>
+    </div>
+    <script src="script.js"></script>
+    <script src="../cursor/cursor.js"></script>
+  </body>
+</html>
